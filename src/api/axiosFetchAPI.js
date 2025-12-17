@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const axiosFetch = axios.create({
-  baseURL: "http://localhost:4000/",
+  baseURL: "https://marksoyiri-y25s2001.vercel.app/",
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json'
